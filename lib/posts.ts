@@ -27,6 +27,78 @@ export type PostMeta = {
 
 export const posts: PostMeta[] = [
   {
+    slug: "helping-your-child-set-simple-goals-for-the-new-year",
+    title: "Helping Your Child Set Simple Goals for the New Year",
+    description:
+      "A new year is a gentle chance for a fresh start. Here's how to help your child set small, doable goals that build confidence — without turning January into pressure.",
+    date: "2026-12-05",
+    dateLabel: "December 5, 2026",
+    readingTime: "5 min read",
+    image: "/1000228468.jpg",
+    category: "Parenting & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "simple-ways-to-build-your-childs-general-knowledge",
+    title: "Simple Ways to Build Your Child's General Knowledge at Home",
+    description:
+      "General knowledge isn't about memorising facts for a quiz. It's curiosity about the world. Here are easy, everyday ways to grow it — no extra books or classes needed.",
+    date: "2026-12-04",
+    dateLabel: "December 4, 2026",
+    readingTime: "5 min read",
+    image: "/1000228467.jpg",
+    category: "Learning & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "teaching-children-the-joy-of-giving-this-festive-season",
+    title: "Teaching Children the Joy of Giving This Festive Season",
+    description:
+      "December is full of celebration. It's also the best time to teach children that giving — of time, kindness and small things — feels even better than receiving.",
+    date: "2026-12-03",
+    dateLabel: "December 3, 2026",
+    readingTime: "4 min read",
+    image: "/1000228463.jpg",
+    category: "Parenting & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "why-handwriting-still-matters-in-a-digital-world",
+    title: "Why Handwriting Still Matters in a Digital World",
+    description:
+      "Screens are everywhere, so is neat handwriting still worth the effort? Yes — and the reasons have as much to do with learning and memory as with how the page looks.",
+    date: "2026-12-02",
+    dateLabel: "December 2, 2026",
+    readingTime: "5 min read",
+    image: "/1000228461.jpg",
+    category: "Learning & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "how-to-read-your-childs-report-card-the-right-way",
+    title: "How to Read Your Child's Report Card the Right Way",
+    description:
+      "A report card is a conversation starter, not a verdict. Here's how to read it calmly, ask the right questions, and turn marks into a plan that actually helps your child.",
+    date: "2026-12-01",
+    dateLabel: "December 1, 2026",
+    readingTime: "6 min read",
+    image: "/1000228455.jpg",
+    category: "Parenting & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "winter-health-tips-for-school-children",
+    title: "Winter Health Tips to Keep School Children Fit This Season",
+    description:
+      "Cooler mornings bring coughs, colds and sluggish starts. Simple, practical ways to keep your child warm, well-fed and healthy through the winter school term in Andhra Pradesh.",
+    date: "2026-11-30",
+    dateLabel: "November 30, 2026",
+    readingTime: "5 min read",
+    image: "/1000228469.jpg",
+    category: "Health & Wellbeing",
+    author: "SREE SREE Educational Society",
+  },
+  {
     slug: "why-telugu-matters-in-an-english-medium-world",
     title: "Why Telugu Still Matters in an English-Medium World",
     description:

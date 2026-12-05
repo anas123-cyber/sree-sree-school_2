@@ -159,7 +159,7 @@ export default function Page() {
       <p>
         If your child is struggling with something right now, start with the class teacher this
         week — not next term. <Link href="/contact">You can reach us here</Link>, or call
-        08812-244084 during office hours.
+        073968 36142 during office hours.
       </p>
     </ArticleLayout>
   );

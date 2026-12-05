@@ -199,7 +199,7 @@ export default function Page() {
       </p>
       <p>
         Come and see the <Link href="/specifications">campus</Link>, meet a teacher, and ask
-        us anything. Call 08812-244084 or{" "}
+        us anything. Call 073968 36142 or{" "}
         <Link href="/contact">send us an enquiry</Link> and we&rsquo;ll get back to you within
         a working day.
       </p>

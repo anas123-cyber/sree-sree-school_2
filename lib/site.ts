@@ -17,7 +17,7 @@ export const SITE_URL = "https://www.sreesreeeducationalsociety.com";
 //    data — a strong identity signal for Google and AI answer engines.
 //    Leave a URL as "" (empty string) to omit it.
 export const SOCIAL_LINKS = {
-  facebook: "", // e.g. "https://www.facebook.com/sreesreeschool"
+  facebook: "https://www.facebook.com/share/1GkQtEFDyu/",
   instagram: "https://www.instagram.com/sree_sree_school_eluru",
   youtube: "https://youtube.com/@sreesree125", // ?si= share param stripped for a clean canonical URL
   twitter: "",
@@ -40,8 +40,8 @@ export const SITE = {
   description:
     "Sree Sree Educational Society is a holistic, values-based school in Eluru, Andhra Pradesh, established in 1987. We offer Primary and High School education (Grades I–X) with Yoga, Pranayama, sports and co-curricular programs.",
   /** Telephone in human and dial formats */
-  phone: "08812-244084",
-  phoneDial: "+918812244084",
+  phone: "073968 36142",
+  phoneDial: "+917396836142",
   email: "sreesreeeducationsociety1987@gmail.com",
   address: {
     street: "Sriram Nagar 10th Road, Sanivarapupeta",

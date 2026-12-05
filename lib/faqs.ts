@@ -28,7 +28,7 @@ export const homeFaqs = [
   {
     question: "How can I apply for admission to SREE SREE School?",
     answer:
-      "Admissions are open across grades. You can apply by visiting the campus at Sriram Nagar 10th Road, Sanivarapupeta, Eluru, calling 08812-244084, emailing sreesreeeducationsociety1987@gmail.com, or filling out the enquiry form on the Contact page. The admissions team responds within one business day.",
+      "Admissions are open across grades. You can apply by visiting the campus at Sriram Nagar 10th Road, Sanivarapupeta, Eluru, calling 073968 36142, emailing sreesreeeducationsociety1987@gmail.com, or filling out the enquiry form on the Contact page. The admissions team responds within one business day.",
   },
   {
     question: "What makes SREE SREE School different from other schools in Eluru?",
@@ -38,6 +38,6 @@ export const homeFaqs = [
   {
     question: "What are the school timings and office hours?",
     answer:
-      "The administrative office is open Monday to Saturday from 9:00 AM to 5:00 PM. For admission enquiries or a campus visit, call 08812-244084 during these hours.",
+      "The administrative office is open Monday to Saturday from 9:00 AM to 5:00 PM. For admission enquiries or a campus visit, call 073968 36142 during these hours.",
   },
 ];

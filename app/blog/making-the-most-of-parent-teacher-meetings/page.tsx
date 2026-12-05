@@ -191,7 +191,7 @@ export default function Page() {
       </p>
       <p>
         And if you can&rsquo;t make it, call us instead. We would far rather have a five-minute
-        phone conversation than nothing at all. You can reach the office on 08812-244084 or{" "}
+        phone conversation than nothing at all. You can reach the office on 073968 36142 or{" "}
         <Link href="/contact">get in touch here</Link>.
       </p>
     </ArticleLayout>

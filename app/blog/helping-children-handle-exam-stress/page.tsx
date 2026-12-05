@@ -208,7 +208,7 @@ export default function Page() {
       <p>
         If your child is struggling in this way, please tell their class teacher. We would much
         rather know.{" "}
-        <Link href="/contact">You can reach us here</Link> or call 08812-244084.
+        <Link href="/contact">You can reach us here</Link> or call 073968 36142.
       </p>
     </ArticleLayout>
   );

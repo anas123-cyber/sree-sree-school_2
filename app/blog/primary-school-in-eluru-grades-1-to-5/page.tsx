@@ -203,7 +203,7 @@ export default function Page() {
       <p>
         Looking at primary schools in Eluru right now? Come and see an ordinary school day at
         our Sanivarapupeta campus. <Link href="/contact">Book a visit here</Link> or call
-        08812-244084.
+        073968 36142.
       </p>
     </ArticleLayout>
   );
