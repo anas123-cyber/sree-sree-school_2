@@ -22,7 +22,7 @@ import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 export const metadata = pageMetadata({
   title: "Contact & Admissions — Eluru, Andhra Pradesh",
   description:
-    "Contact SREE SREE Educational Society, Eluru: Sriram Nagar 10th Road, Sanivarapupeta; phone 08812-244084; email and admission enquiry form. Office open Mon–Sat, 9 AM–5 PM.",
+    "Contact SREE SREE Educational Society, Eluru: Sriram Nagar 10th Road, Sanivarapupeta; phone 073968 36142; email and admission enquiry form. Office open Mon–Sat, 9 AM–5 PM.",
   path: "/contact",
 });
 
@@ -106,7 +106,7 @@ export default function Contact() {
               </div>
               <div>
                 <h3 className="font-bold text-primary mb-1">Phone</h3>
-                <p className="text-gray-600 text-sm">08812-244084</p>
+                <p className="text-gray-600 text-sm">073968 36142</p>
               </div>
             </div>
             

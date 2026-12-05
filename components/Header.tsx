@@ -105,7 +105,7 @@ export default function Header() {
             </div>
             <div className="block leading-none">
               <h1
-                className="whitespace-nowrap font-black text-[1.55rem] min-[400px]:text-[1.9rem] sm:text-[2.2rem] min-[1200px]:text-[2.3rem] 2xl:text-[2.7rem] leading-none text-brand-red tracking-[-0.02em]"
+                className="whitespace-nowrap font-black text-[1.55rem] min-[400px]:text-[1.9rem] sm:text-[2.2rem] min-[1200px]:text-[2.3rem] 2xl:text-[2.5rem] leading-none text-brand-red tracking-[-0.02em]"
                 style={{ fontFamily: '"Times New Roman", Times, serif' }}
               >
                 SREE SREE
@@ -117,7 +117,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden min-[1200px]:flex items-center gap-4 2xl:gap-8">
+          <nav className="hidden min-[1200px]:flex items-center gap-4 2xl:gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}

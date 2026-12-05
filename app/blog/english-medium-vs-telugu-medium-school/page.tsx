@@ -42,7 +42,7 @@ const faqs = [
   {
     question: "How are languages taught at SREE SREE Educational Society?",
     answer:
-      "SREE SREE Educational Society in Eluru teaches English, Telugu and Hindi as full subjects from the primary years onward, and its teachers are free to explain a concept in whichever language a child understands best. Parents can confirm the exact medium of instruction for a given grade by calling the school office on 08812-244084.",
+      "SREE SREE Educational Society in Eluru teaches English, Telugu and Hindi as full subjects from the primary years onward, and its teachers are free to explain a concept in whichever language a child understands best. Parents can confirm the exact medium of instruction for a given grade by calling the school office on 073968 36142.",
   },
 ];
 
@@ -192,7 +192,7 @@ export default function Page() {
         English, Telugu and Hindi are each taught as full subjects, and teachers explain
         concepts in whichever language a child follows best. See our{" "}
         <Link href="/academics">academics page</Link> for the full subject list, or call
-        08812-244084 to confirm details for a particular grade.
+        073968 36142 to confirm details for a particular grade.
       </p>
     </ArticleLayout>
   );

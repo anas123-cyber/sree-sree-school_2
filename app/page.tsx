@@ -18,7 +18,7 @@ import { homeFaqs } from "@/lib/faqs";
 export const metadata = pageMetadata({
   title: "Best School in Eluru | SREE SREE Educational Society (Since 1987)",
   description:
-    "SREE SREE Educational Society is a leading holistic school in Eluru, Andhra Pradesh since 1987 — Primary & High School (Grades I–X) with Yoga, sports and value-based learning. Admissions open. Call 08812-244084.",
+    "SREE SREE Educational Society is a leading holistic school in Eluru, Andhra Pradesh since 1987 — Primary & High School (Grades I–X) with Yoga, sports and value-based learning. Admissions open. Call 073968 36142.",
   path: "/",
   keywords: [
     "best school in Eluru",
