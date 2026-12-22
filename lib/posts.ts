@@ -27,6 +27,78 @@ export type PostMeta = {
 
 export const posts: PostMeta[] = [
   {
+    slug: "top-schools-in-eluru-what-to-look-for",
+    title: "Top Schools in Eluru: What Every Parent Should Look For",
+    description:
+      "Searching for the top schools in Eluru? Here are the seven things that actually matter when you compare schools — academics, safety, values, activities, fees and more.",
+    date: "2026-12-22",
+    dateLabel: "December 22, 2026",
+    readingTime: "7 min read",
+    image: "/IMG-20260615-WA0046.jpg",
+    category: "Admissions & Guidance",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "best-english-medium-school-in-eluru",
+    title: "Choosing the Best English-Medium School in Eluru",
+    description:
+      "English medium opens doors, but not all English-medium schools are equal. Here's what makes a genuinely good English-medium school in Eluru — and the questions to ask.",
+    date: "2026-12-21",
+    dateLabel: "December 21, 2026",
+    readingTime: "6 min read",
+    image: "/1000228470.jpg",
+    category: "Admissions & Guidance",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "best-state-board-school-in-eluru",
+    title: "Why the State Board Is a Strong Choice — Best State Board School in Eluru",
+    description:
+      "The Andhra Pradesh State Board offers a solid, affordable, well-rounded education. Here's why it suits most families in Eluru, and what to look for in a good State Board school.",
+    date: "2026-12-20",
+    dateLabel: "December 20, 2026",
+    readingTime: "6 min read",
+    image: "/1000228481.jpg",
+    category: "Admissions & Guidance",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "schools-in-sriram-nagar-eluru",
+    title: "Schools in Sriram Nagar, Eluru: A Local Parent's Guide",
+    description:
+      "Looking for a good school in or near Sriram Nagar, Eluru? A practical guide to choosing a school close to home, and what families in this area value most.",
+    date: "2026-12-19",
+    dateLabel: "December 19, 2026",
+    readingTime: "5 min read",
+    image: "/1000228485.jpg",
+    category: "Admissions & Guidance",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "values-and-ethics-education-at-sree-sree",
+    title: "Values & Ethics Education: Raising Good Humans, Not Just Good Students",
+    description:
+      "Marks matter, but character lasts a lifetime. Here's how values and ethics are woven into everyday school life — and why so many Eluru parents now look for it first.",
+    date: "2026-12-18",
+    dateLabel: "December 18, 2026",
+    readingTime: "6 min read",
+    image: "/1000228489.jpg",
+    category: "Learning & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
+    slug: "school-with-robotics-yoga-and-values-in-eluru",
+    title: "One School, Three Strengths: Robotics, Yoga & Values in Eluru",
+    description:
+      "Future skills, inner calm, and strong character — the best schools balance all three. Here's why a mix of robotics, yoga and values gives children in Eluru a real head start.",
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    readingTime: "5 min read",
+    image: "/IMG-20260615-WA0047.jpg",
+    category: "Learning & Values",
+    author: "SREE SREE Educational Society",
+  },
+  {
     slug: "helping-your-child-set-simple-goals-for-the-new-year",
     title: "Helping Your Child Set Simple Goals for the New Year",
     description:
