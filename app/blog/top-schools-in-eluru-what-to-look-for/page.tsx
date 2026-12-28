@@ -53,7 +53,9 @@ export default function Page() {
       </p>
       <p>
         The honest answer is that the <em>best</em> school is the one that fits your child. Still,
-        the strongest schools share the same seven qualities. Here&rsquo;s what to look for.
+        the strongest schools share the same seven qualities. Here&rsquo;s what to look for. (For a
+        fuller walkthrough, see our complete guide to the{" "}
+        <Link href="/blog/best-school-in-eluru">best school in Eluru</Link>.)
       </p>
 
       <h2>1. Strong, clear academics</h2>

@@ -27,6 +27,18 @@ export type PostMeta = {
 
 export const posts: PostMeta[] = [
   {
+    slug: "best-school-in-eluru",
+    title: "Best School in Eluru (2026): An Honest Guide for Parents",
+    description:
+      "Looking for the best school in Eluru? Here's an honest, practical guide to the seven things that actually make a school one of the top schools in Eluru — and how to compare and choose with confidence.",
+    date: "2026-12-26",
+    dateLabel: "December 26, 2026",
+    readingTime: "8 min read",
+    image: "/IMG-20260615-WA0047.jpg",
+    category: "Admissions & Guidance",
+    author: "SREE SREE Educational Society",
+  },
+  {
     slug: "top-schools-in-eluru-what-to-look-for",
     title: "Top Schools in Eluru: What Every Parent Should Look For",
     description:

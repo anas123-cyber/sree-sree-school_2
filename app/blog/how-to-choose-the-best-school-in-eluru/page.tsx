@@ -30,7 +30,8 @@ export default function Page() {
         &ldquo;best&rdquo; school is not simply the one with the highest fees or the
         flashiest building; it is the one that fits <strong>your child&rsquo;s needs</strong>{" "}
         and your family&rsquo;s values. This guide walks you through the ten factors that
-        matter most, so you can decide with confidence.
+        matter most, so you can decide with confidence. For a shorter overview, see our guide to the{" "}
+        <Link href="/blog/best-school-in-eluru">best school in Eluru</Link>.
       </p>
 
       <h2>1. Academic quality and teaching approach</h2>
